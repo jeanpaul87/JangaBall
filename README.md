@@ -2,7 +2,7 @@
 # 🔵 Janga Ball – Balance Ball Pro
 
 <p align="center">
-  <img src="assets/icon.png" width="140" alt="Janga Ball icon">
+  <img src="assets/icon.png" width="40" alt="Janga Ball icon">
 </p>
 
 <h3 align="center">Balance. Focus. Don't fall.</h3>
@@ -23,13 +23,13 @@
 ## 🎮 Gameplay
 
 <p align="center">
-  <img src="assets/screenshot-1.png" width="48%" alt="Gameplay screenshot 1">
-  <img src="assets/screenshot-2.png" width="48%" alt="Gameplay screenshot 2">
+  <img src="assets/screenshot-1.png" width="18%" alt="Gameplay screenshot 1">
+  <img src="assets/screenshot-2.png" width="18%" alt="Gameplay screenshot 2">
 </p>
 
 <p align="center">
-  <img src="assets/screenshot-3.png" width="48%" alt="Gameplay screenshot 3">
-  <img src="assets/screenshot-4.png" width="48%" alt="Gameplay screenshot 4">
+  <img src="assets/screenshot-3.png" width="18%" alt="Gameplay screenshot 3">
+  <img src="assets/screenshot-4.png" width="18%" alt="Gameplay screenshot 4">
 </p>
 
 ---
